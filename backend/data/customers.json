@@ -1,0 +1,448 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST-001",
+      "name": "Sarah Chen",
+      "email": "sarah.chen@email.com",
+      "member_since": "2023-03-15",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10001",
+          "date": "2026-05-10",
+          "status": "delivered",
+          "total": 89.99,
+          "payment_method": "visa_4242",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10001-1",
+              "sku": "SHOE-RUN-42",
+              "name": "CloudRunner Pro Sneakers",
+              "price": 89.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "footwear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-002",
+      "name": "Marcus Johnson",
+      "email": "marcus.j@email.com",
+      "member_since": "2022-11-02",
+      "refund_requests_90d": 1,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10002",
+          "date": "2026-05-28",
+          "status": "delivered",
+          "total": 34.99,
+          "payment_method": "mastercard_5555",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10002-1",
+              "sku": "CLR-TSHIRT-M",
+              "name": "Clearance Basic Tee",
+              "price": 34.99,
+              "final_sale": true,
+              "refunded": false,
+              "category": "apparel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-003",
+      "name": "Emily Rodriguez",
+      "email": "emily.r@email.com",
+      "member_since": "2024-01-20",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10003",
+          "date": "2026-04-01",
+          "status": "delivered",
+          "total": 249.00,
+          "payment_method": "amex_3782",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10003-1",
+              "sku": "JACKET-WIN-L",
+              "name": "Alpine Winter Jacket",
+              "price": 249.00,
+              "final_sale": false,
+              "refunded": false,
+              "category": "outerwear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-004",
+      "name": "David Kim",
+      "email": "david.kim@email.com",
+      "member_since": "2021-06-08",
+      "refund_requests_90d": 4,
+      "fraud_flags": ["HIGH_REFUND_RATE"],
+      "orders": [
+        {
+          "order_id": "ORD-10004",
+          "date": "2026-05-20",
+          "status": "delivered",
+          "total": 159.99,
+          "payment_method": "visa_1234",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10004-1",
+              "sku": "WATCH-SPORT",
+              "name": "SportFit Smartwatch",
+              "price": 159.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "electronics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-005",
+      "name": "Jessica Williams",
+      "email": "jessica.w@email.com",
+      "member_since": "2023-08-14",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10005",
+          "date": "2026-05-25",
+          "status": "processing",
+          "total": 599.99,
+          "payment_method": "visa_9876",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10005-1",
+              "sku": "LAPTOP-STAND-PRO",
+              "name": "ErgoStand Laptop Stand Pro",
+              "price": 599.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "accessories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-006",
+      "name": "Robert Taylor",
+      "email": "robert.t@email.com",
+      "member_since": "2020-02-28",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10006",
+          "date": "2026-05-15",
+          "status": "delivered",
+          "total": 750.00,
+          "payment_method": "wire_transfer",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10006-1",
+              "sku": "SOFA-CUSHION-SET",
+              "name": "Premium Sofa Cushion Set (6pc)",
+              "price": 750.00,
+              "final_sale": false,
+              "refunded": false,
+              "category": "home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-007",
+      "name": "Amanda Foster",
+      "email": "amanda.f@email.com",
+      "member_since": "2024-05-03",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10007",
+          "date": "2026-05-22",
+          "status": "delivered",
+          "total": 45.00,
+          "payment_method": "paypal",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10007-1",
+              "sku": "GIFT-CARD-50",
+              "name": "Digital Gift Card $50",
+              "price": 45.00,
+              "final_sale": true,
+              "refunded": false,
+              "category": "digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-008",
+      "name": "James O'Brien",
+      "email": "james.obrien@email.com",
+      "member_since": "2022-09-17",
+      "refund_requests_90d": 2,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10008",
+          "date": "2026-03-20",
+          "status": "delivered",
+          "total": 129.99,
+          "payment_method": "visa_5678",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10008-1",
+              "sku": "HEADPHONE-BT",
+              "name": "SoundWave Bluetooth Headphones",
+              "price": 129.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "electronics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-009",
+      "name": "Priya Patel",
+      "email": "priya.p@email.com",
+      "member_since": "2023-12-01",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10009",
+          "date": "2026-05-18",
+          "status": "delivered",
+          "total": 189.99,
+          "payment_method": "visa_9012",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10009-1",
+              "sku": "CUSTOM-NECKLACE",
+              "name": "Personalized Name Necklace",
+              "price": 189.99,
+              "final_sale": true,
+              "refunded": false,
+              "category": "jewelry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-010",
+      "name": "Michael Brown",
+      "email": "michael.b@email.com",
+      "member_since": "2021-04-22",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10010",
+          "date": "2026-05-12",
+          "status": "refunded",
+          "total": 79.99,
+          "payment_method": "mastercard_3333",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10010-1",
+              "sku": "BACKPACK-TRAVEL",
+              "name": "TravelLite Backpack 40L",
+              "price": 79.99,
+              "final_sale": false,
+              "refunded": true,
+              "category": "bags"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-011",
+      "name": "Lisa Nguyen",
+      "email": "lisa.nguyen@email.com",
+      "member_since": "2024-07-19",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10011",
+          "date": "2026-05-27",
+          "status": "delivered",
+          "total": 299.99,
+          "payment_method": "visa_2468",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10011-1",
+              "sku": "DESK-LAMP-LED",
+              "name": "Architect LED Desk Lamp",
+              "price": 299.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-012",
+      "name": "Chris Anderson",
+      "email": "chris.a@email.com",
+      "member_since": "2022-03-10",
+      "refund_requests_90d": 0,
+      "fraud_flags": ["CHARGEBACK_PENDING"],
+      "orders": [
+        {
+          "order_id": "ORD-10012",
+          "date": "2026-05-08",
+          "status": "delivered",
+          "total": 449.99,
+          "payment_method": "visa_1357",
+          "chargeback": true,
+          "line_items": [
+            {
+              "line_item_id": "LI-10012-1",
+              "sku": "TABLET-10IN",
+              "name": "NovaTab 10\" Tablet",
+              "price": 449.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "electronics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-013",
+      "name": "Rachel Green",
+      "email": "rachel.g@email.com",
+      "member_since": "2023-05-25",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10013",
+          "date": "2026-05-24",
+          "status": "delivered",
+          "total": 59.99,
+          "payment_method": "apple_pay",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10013-1",
+              "sku": "SWIM-BIKINI-M",
+              "name": "Coral Reef Bikini Set",
+              "price": 59.99,
+              "final_sale": true,
+              "refunded": false,
+              "category": "swimwear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-014",
+      "name": "Kevin Martinez",
+      "email": "kevin.m@email.com",
+      "member_since": "2024-02-14",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10014",
+          "date": "2026-05-26",
+          "status": "delivered",
+          "total": 119.98,
+          "payment_method": "visa_8024",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10014-1",
+              "sku": "PANTS-CHINO-32",
+              "name": "Classic Chino Pants",
+              "price": 59.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "apparel"
+            },
+            {
+              "line_item_id": "LI-10014-2",
+              "sku": "BELT-LEATHER",
+              "name": "Genuine Leather Belt",
+              "price": 59.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "accessories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-015",
+      "name": "Nicole Adams",
+      "email": "nicole.adams@email.com",
+      "member_since": "2021-10-30",
+      "refund_requests_90d": 0,
+      "fraud_flags": [],
+      "orders": [
+        {
+          "order_id": "ORD-10015",
+          "date": "2026-05-29",
+          "status": "delivered",
+          "total": 479.99,
+          "payment_method": "mastercard_7777",
+          "chargeback": false,
+          "line_items": [
+            {
+              "line_item_id": "LI-10015-1",
+              "sku": "OFFICE-CHAIR-M",
+              "name": "ErgoMax Office Chair",
+              "price": 479.99,
+              "final_sale": false,
+              "refunded": false,
+              "category": "furniture"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
